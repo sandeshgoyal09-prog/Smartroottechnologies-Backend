@@ -1,0 +1,7 @@
+com/example/demo/dao/IClientRepository.class
+com/example/demo/dao/ClientRepository.class
+com/example/demo/service/EmailService.class
+com/example/demo/SmartroottechnologiesApplication.class
+com/example/demo/ClientController.class
+com/example/demo/entities/Client.class
+com/example/demo/WebConfig.class
